@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Dia das Mães</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="hearts" aria-hidden="true"></div>
+
+  <header class="hero" id="inicio">
+    <nav class="topbar" aria-label="Navegação principal">
+      <a href="#inicio" class="brand">Fabiana</a>
+      <div class="nav-links">
+        <a href="#galeria">Fotos</a>
+        <a href="#musica">Música</a>
+        <a href="#timeline">Linha do tempo</a>
+        <a href="#declaracao">Declaração</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <p class="eyebrow"></p>
+      <h1>Feliz Dia das Mães</h1>
+      <p class="hero-text">
+       Para a mulher mais guerreira e sensível que eu conheço, que dá mais sentido à minha vida.
+      <div class="hero-actions">
+        <a class="button primary" href="#galeria">Ver surpresas</a>
+        <button class="button ghost" id="startMagic" type="button">Começar magia</button>
+      </div>
+    </div>
+
+    <button class="scroll-cue" type="button" data-target="#galeria" aria-label="Ir para a galeria">
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="section intro-band">
+      <div class="intro-grid">
+        <div>
+          <p class="section-kicker"></p>
+          <h2>Batalhas que ninguém viu, você teve que enfrentar,
+mas com garra e coragem, nunca deixou de lutar.</h2>
+        </div>
+      <p>
+
+       </p><p></p><p></p>
+      </div>
+    </section>
+
+    <section class="section" id="galeria">
+      <div class="section-heading">
+        <p class="section-kicker">Cada foto, um motivo pra amar ainda mais.</p>
+        <h2>Amor em cada detalhe</h2>
+        <p></p>
+      </div>
+
+      <div class="gallery-shell">
+        <button class="round-control" id="prevPhoto" type="button" aria-label="Foto anterior">‹</button>
+        <article class="photo-card" id="photoCard">
+          <img id="mainPhoto" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1200&q=80" alt="Foto especial de Fabiana">
+          <div class="photo-caption">
+            <p id="photoLabel">Lembranca 1</p>
+          <h3 id="photoQuote">"Mãe, você é o lugar onde o amor sempre encontra casa."</h3>
+          </div>
+        </article>
+        <button class="round-control" id="nextPhoto" type="button" aria-label="Proxima foto">›</button>
+      </div>
+
+      <div class="thumbs" id="thumbs" aria-label="Selecionar foto"></div>
+    </section>
+
+    <section class="section quote-band">
+      <div class="quote-track" aria-label="Frases de carinho">
+        <button class="quote-chip active" type="button">Eu te amo com a alma, porque a alma nunca morre e meu amor por você é eterno.</button>
+        <button class="quote-chip" type="button">Palavras não são suficientes para descrever o quanto você é importante.</button>
+        <button class="quote-chip" type="button">Você é a melhor inspiração que alguém pode ter.</button>
+        <button class="quote-chip" type="button">Que falte tudo na minha vida, menos você.</button>
+      </div>
+      <p class="quote-display" id="quoteDisplay">Seu carinho acalma qualquer tempestade.</p>
+    </section>
+
+    <section class="section music-section" id="musica">
+      <div class="music-visual">
+        <div class="record" id="record">
+          <div></div>
+        </div>
+      </div>
+      <div class="music-copy">
+        <p class="section-kicker">Música especial</p>
+        <h2>Maria, Maria</h2>
+        <p>
+          Uma música para lembrar a força, a beleza e a coragem que existem em
+          você.
+        </p>
+        <div class="music-actions">
+          <button class="button primary" id="musicButton" type="button">Tocar homenagem</button>
+          <a class="button outline" href="https://open.spotify.com/search/Maria%20Maria%20Elis%20Regina" target="_blank" rel="noreferrer">Abrir Maria, Maria</a>
+        </div>
+        <p class="tiny-note">
+          
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="timeline">
+      <div class="section-heading">
+        <p class="section-kicker">Linha do tempo</p>
+        <h2>Alguns momentos que contam uma história linda</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <span>01</span>
+          <h3>Dia 03 de março de 1989</h3>
+          <p>Veio ao mundo trazendo amor e alegria.</p>
+        </article>
+        <article class="timeline-item">
+          <span>02</span>
+          <h3>Dia 16 de Janeiro de 2008</h3>
+          <p>Ganhou o melhor presente que Deus podia dar seu filho Ezequiel</p>
+        </article>
+        <article class="timeline-item">
+          <span>03</span>
+          <h3>Dias atuais</h3>
+          <p>Ela se tornou uma mulher ainda mais forte, sem medo de enfrentar qualquer desafio</p>
+        </article>
+        <article class="timeline-item">
+          <span>04</span>
+          <h3>Hoje e sempre</h3>
+          <p>Hoje a homenagem é sua, mas a gratidão por você existe todos os dias.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section declaration-section" id="declaracao">
+      <div class="letter">
+        <p class="section-kicker">Declaração</p>
+        <h2>Mãe</h2>
+        <p id="typedDeclaration"></p>
+        <button class="button primary" id="replayDeclaration" type="button">Rever declaração</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Feito com amor para Fabiana. Feliz Dia das Mães.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
